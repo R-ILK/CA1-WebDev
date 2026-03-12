@@ -1,0 +1,16 @@
+<div class="container-fluid min-vh-100 bg-dark text-white">
+  <div class="row">
+    <div class="col-md-2 bg-black min-vh-100 p-4 d-flex flex-column gap-3">
+      <h1 class="fs-4 fw-bold text-warning">{{ title() }}</h1>
+      <nav class="d-flex flex-column gap-2">
+        <a routerLink="/" routerLinkActive="active" class="text-decoration-none text-white-50 nav-link">Home</a>
+        <a routerLink="/about" routerLinkActive="active" class="text-decoration-none text-white-50 nav-link">About</a>
+      </nav>
+    </div>
+
+    <!-- Main content -->
+    <div class="col-md-10 p-4">
+      <router-outlet></router-outlet>
+    </div>
+  </div>
+</div>
